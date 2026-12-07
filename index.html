@@ -449,8 +449,8 @@
             </div>
             <div class="p-4 sm:p-5 rounded-xl pepper-card">
               <span class="text-[10px] uppercase font-mono font-bold text-[#737373] block mb-1">Certifications</span>
-              <span class="font-display text-xl font-bold text-white block">3 Credentials</span>
-              <span class="text-xs text-[#B3B3B3] mt-0.5 block">Cisco, Python, PMI</span>
+              <span class="font-display text-xl font-bold text-white block">4 Credentials</span>
+              <span class="text-xs text-[#B3B3B3] mt-0.5 block">Cisco ×2, Python, PMI</span>
             </div>
           </div>
 
@@ -789,7 +789,7 @@
 
         <!-- 3D Perspective Stage -->
         <div id="cert-spin-stage" class="cert-spin-stage">
-          <!-- 3D Cylindrical Ring (6 Panels = 3 Certifications × 2 around 360° Ring) -->
+          <!-- 3D Cylindrical Ring (8 Panels = 4 Certifications × 2 around 360° Ring) -->
           <div id="cert-spin-ring" class="cert-spin-ring">
             
             <!-- Panel 0 (0°): IT Specialist - Python -->
@@ -801,7 +801,7 @@
               </div>
             </div>
 
-            <!-- Panel 1 (60°): PMI Project Management Ready -->
+            <!-- Panel 1 (45°): PMI Project Management Ready -->
             <div class="cert-spin-panel" onclick="openCertModal('assets/images/certifications/pmi-project-management-ready.png', 'PMI Project Management Ready® (ID: waQWT-H92N)', 'assets/docs/certifications/pmi-project-management-ready.pdf')">
               <img src="assets/images/certifications/pmi-project-management-ready.png" alt="PMI Project Management Ready Certificate">
               <div class="cert-spin-panel-overlay">
@@ -810,7 +810,7 @@
               </div>
             </div>
 
-            <!-- Panel 2 (120°): Cisco CCST Networking -->
+            <!-- Panel 2 (90°): Cisco CCST Networking -->
             <div class="cert-spin-panel" onclick="openCertModal('assets/images/certifications/cisco-ccst-networking.png', 'Cisco Certified Support Technician (CCST) Networking (ID: 8Sx2-u8wz)', 'assets/docs/certifications/cisco-ccst-networking.pdf')">
               <img src="assets/images/certifications/cisco-ccst-networking.png" alt="Cisco CCST Networking Certificate">
               <div class="cert-spin-panel-overlay">
@@ -819,7 +819,16 @@
               </div>
             </div>
 
-            <!-- Panel 3 (180°): IT Specialist - Python -->
+            <!-- Panel 3 (135°): Cisco CCST Cybersecurity -->
+            <div class="cert-spin-panel" onclick="openCertModal('assets/images/certifications/cisco-ccst-cybersecurity.png', 'Cisco Certified Support Technician (CCST) Cybersecurity (ID: wEemo-48cp)', 'assets/docs/certifications/cisco-ccst-cybersecurity.pdf')">
+              <img src="assets/images/certifications/cisco-ccst-cybersecurity.png" alt="Cisco CCST Cybersecurity Certificate">
+              <div class="cert-spin-panel-overlay">
+                <span class="text-[9px] font-mono uppercase tracking-wider text-emerald-400 font-bold">Cisco · Nov 27, 2026</span>
+                <span class="font-display text-xs font-bold text-white">Cisco CCST — Cybersecurity</span>
+              </div>
+            </div>
+
+            <!-- Panel 4 (180°): IT Specialist - Python -->
             <div class="cert-spin-panel" onclick="openCertModal('assets/images/certifications/it-specialist-python.png', 'Information Technology Specialist — Python (ID: wCp8b-48J9)', 'assets/docs/certifications/it-specialist-python.pdf')">
               <img src="assets/images/certifications/it-specialist-python.png" alt="IT Specialist in Python Certificate">
               <div class="cert-spin-panel-overlay">
@@ -828,7 +837,7 @@
               </div>
             </div>
 
-            <!-- Panel 4 (240°): PMI Project Management Ready -->
+            <!-- Panel 5 (225°): PMI Project Management Ready -->
             <div class="cert-spin-panel" onclick="openCertModal('assets/images/certifications/pmi-project-management-ready.png', 'PMI Project Management Ready® (ID: waQWT-H92N)', 'assets/docs/certifications/pmi-project-management-ready.pdf')">
               <img src="assets/images/certifications/pmi-project-management-ready.png" alt="PMI Project Management Ready Certificate">
               <div class="cert-spin-panel-overlay">
@@ -837,7 +846,7 @@
               </div>
             </div>
 
-            <!-- Panel 5 (300°): Cisco CCST Networking -->
+            <!-- Panel 6 (270°): Cisco CCST Networking -->
             <div class="cert-spin-panel" onclick="openCertModal('assets/images/certifications/cisco-ccst-networking.png', 'Cisco Certified Support Technician (CCST) Networking (ID: 8Sx2-u8wz)', 'assets/docs/certifications/cisco-ccst-networking.pdf')">
               <img src="assets/images/certifications/cisco-ccst-networking.png" alt="Cisco CCST Networking Certificate">
               <div class="cert-spin-panel-overlay">
@@ -846,12 +855,21 @@
               </div>
             </div>
 
+            <!-- Panel 7 (315°): Cisco CCST Cybersecurity -->
+            <div class="cert-spin-panel" onclick="openCertModal('assets/images/certifications/cisco-ccst-cybersecurity.png', 'Cisco Certified Support Technician (CCST) Cybersecurity (ID: wEemo-48cp)', 'assets/docs/certifications/cisco-ccst-cybersecurity.pdf')">
+              <img src="assets/images/certifications/cisco-ccst-cybersecurity.png" alt="Cisco CCST Cybersecurity Certificate">
+              <div class="cert-spin-panel-overlay">
+                <span class="text-[9px] font-mono uppercase tracking-wider text-emerald-400 font-bold">Cisco · Nov 27, 2026</span>
+                <span class="font-display text-xs font-bold text-white">Cisco CCST — Cybersecurity</span>
+              </div>
+            </div>
+
           </div>
         </div>
       </div>
 
       <!-- Certifications Details & Verification Grid -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
         
         <!-- Cert 1: IT Specialist - Python -->
         <div class="p-6 rounded-2xl pepper-card flex flex-col justify-between space-y-4 reveal-item reveal-delay-2 border border-[#2B2B2B] hover:border-white/40 transition-all duration-300">
@@ -969,6 +987,48 @@
               </button>
               <div class="flex items-center gap-3">
                 <a href="assets/docs/certifications/cisco-ccst-networking.pdf" target="_blank" rel="noopener noreferrer" class="text-white hover:text-[#B3B3B3] inline-flex items-center gap-1 transition-colors" title="Open Official PDF">
+                  <i class="fa-solid fa-file-pdf text-xs"></i> PDF
+                </a>
+                <a href="https://verify.certiport.com" target="_blank" rel="noopener noreferrer" class="text-[#B3B3B3] hover:text-white inline-flex items-center gap-1 transition-colors" title="Verify on Certiport">
+                  <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i> Verify
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cert 4: Cisco Certified Support Technician (CCST) Cybersecurity -->
+        <div class="p-6 rounded-2xl pepper-card flex flex-col justify-between space-y-4 reveal-item reveal-delay-5 border border-[#2B2B2B] hover:border-white/40 transition-all duration-300">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-[#0A0A0A] border border-[#2B2B2B] text-[10px] font-bold text-white flex items-center gap-1.5">
+                <i class="fa-solid fa-shield-halved text-[#34D399] text-xs"></i> Cisco Systems
+              </span>
+              <span class="text-[10px] font-mono text-emerald-400 font-semibold flex items-center gap-1">
+                <i class="fa-solid fa-circle-check text-[9px]"></i> Nov 27, 2026
+              </span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white">
+              Cisco CCST — Cybersecurity
+            </h3>
+            <p class="text-xs text-[#B3B3B3] mt-1.5 leading-relaxed">
+              Official Cisco certification validating essential security principles, network &amp; endpoint security, vulnerability assessment, and incident response.
+            </p>
+          </div>
+
+          <div class="space-y-3">
+            <div class="flex items-center justify-between px-3 py-1.5 rounded-lg bg-[#0A0A0A] border border-[#2B2B2B] text-[11px]">
+              <span class="text-[#737373] font-mono">Verify ID:</span>
+              <code class="text-white font-mono font-bold tracking-wide">wEemo-48cp</code>
+            </div>
+
+            <div class="flex items-center justify-between gap-2 text-xs font-bold pt-3 border-t border-[#2B2B2B]">
+              <button type="button" onclick="openCertModal('assets/images/certifications/cisco-ccst-cybersecurity.png', 'Cisco Certified Support Technician (CCST) Cybersecurity (ID: wEemo-48cp)', 'assets/docs/certifications/cisco-ccst-cybersecurity.pdf')" class="px-3 py-1.5 rounded-lg bg-white text-black hover:bg-[#D4D4D4] inline-flex items-center gap-1.5 transition-all shadow-sm font-semibold">
+                <i class="fa-solid fa-eye text-[10px]"></i>
+                <span>View Certificate</span>
+              </button>
+              <div class="flex items-center gap-3">
+                <a href="assets/docs/certifications/cisco-ccst-cybersecurity.pdf" target="_blank" rel="noopener noreferrer" class="text-white hover:text-[#B3B3B3] inline-flex items-center gap-1 transition-colors" title="Open Official PDF">
                   <i class="fa-solid fa-file-pdf text-xs"></i> PDF
                 </a>
                 <a href="https://verify.certiport.com" target="_blank" rel="noopener noreferrer" class="text-[#B3B3B3] hover:text-white inline-flex items-center gap-1 transition-colors" title="Verify on Certiport">
